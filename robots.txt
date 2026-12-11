@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://raya-beauty-salon.vercel.app/sitemap.xml
